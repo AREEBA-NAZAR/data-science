@@ -1,10 +1,3 @@
-# DSCM4L6 Activity 2: Prime Sieve and Palindromic Primes (complete program)
-# How to run: python3 prime_sieve.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Part 1: the Sieve of Eratosthenes finds every prime up to a limit; we count its crossings.
-# Part 2: a palindromic prime reads the same backwards (131). Sieve first, then reverse only the primes.
-# One crossing = marking one multiple as "not prime". We count every crossing.
-
 
 def sieve(n):
     """Return (list of all primes from 2 to n, number of crossings) for n of 2 or more."""

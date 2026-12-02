@@ -1,10 +1,3 @@
-# DSCM4L5 Activity 1: Palindrome Number (complete program)
-# How to run: python3 palindrome.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# A palindrome number reads the same forwards and backwards (121, 12321).
-# We reverse the number digit by digit with % 10 and // 10 and count the steps:
-# one step per digit, so a number with d digits takes d steps.
-
 
 def reverse_number(n):
     """Reverse the digits of a whole number n (0 or more). Returns (reversed, steps)."""

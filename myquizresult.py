@@ -1,29 +1,14 @@
-# DSCM4L2 After Class Project: My Quiz Result Searcher (starter)
-# How to run: python3 quiz_searcher.py, or paste into one Google Colab cell and press Run.
-# Lines marked (given) are done for you. Your job is TODO 1 to TODO 3. Do them in order.
-# Each TODO ends with a Check line: run the file after every TODO and compare.
-# Errors appear at the bottom of the output; the last line names the problem.
-# A teacher searches a class's quiz scores and looks for pairs of students with the
-# same score. Count the checks for 8 and 16 students and classify each by its growth.
 
 
 def count_checks(scores, target):
     """Linear search: return (index or -1, checks made)."""
     checks = 0
-    # TODO 1: Linear search: visit every index, add 1 to checks for each score you look
-    #         at, and send back the index and checks as soon as the score equals target.
-    #         Check: best search 1 check; missing score 8 checks for 8 students.
-    return -1, checks
 
 
 def same_score_pairs(scores):
     """Compare every pair of students once: return (pairs with the same score, checks)."""
     pairs = 0
     checks = 0
-    # TODO 2: Compare every pair of students exactly once: for each i, look only at the
-    #         students after it (j bigger than i). Add 1 to checks per comparison and 1
-    #         to pairs when the two scores are equal.
-    #         Check: 1 with 28 checks (every pair) for 8 students.
     return pairs, checks
 
 

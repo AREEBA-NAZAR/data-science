@@ -1,11 +1,3 @@
-# DSCM4L6 After Class Project: Two-Digit Primes (starter)
-# How to run: python3 two_digit_primes.py, or paste into one Google Colab cell and press Run.
-# Lines marked (given) are done for you. Your job is TODO 1 to TODO 3. Do them in order.
-# Each TODO ends with a Check line: run the file after every TODO and compare.
-# Errors appear at the bottom of the output; the last line names the problem.
-# The school quiz club gives every team a code that must be a two-digit prime (10 to 99).
-# Find all the possible codes with the Sieve of Eratosthenes, and count the crossings.
-
 
 def sieve(n):
     """Return (list of all primes from 2 to n, number of crossings)."""

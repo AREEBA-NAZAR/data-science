@@ -1,10 +1,3 @@
-# DSCM4L5 Activity 2: GCD (complete program)
-# How to run: python3 gcd.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# The GCD (HCF) of a and b is the biggest number that divides both exactly.
-# Brute force tries every candidate; Euclid's algorithm keeps replacing
-# (a, b) with (b, a % b). Both count their steps so we can compare them.
-
 
 def gcd_brute(first, second):
     """Brute force: try min(a, b), then 1 less, ... down to 1. Returns (gcd, steps)."""

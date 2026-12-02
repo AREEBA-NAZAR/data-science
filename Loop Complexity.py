@@ -1,9 +1,3 @@
-# DSCM4L2 Activity 3: Loop Complexity (complete program)
-# How to run: python3 loop_complexity.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Four loop shapes count how many times their innermost line runs. We grow n by
-# x10 and look at the steps: about x10 means O(n), about x100 means O(n^2).
-
 
 def two_loops_in_a_row(n):
     steps = 0

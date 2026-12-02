@@ -1,8 +1,3 @@
-# DSCM4L6 Activity 1: Check If a Number Is Prime (complete program)
-# How to run: python3 check_prime.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# One check = one division test n % i. We stop as soon as i * i is bigger than n.
-
 
 def is_prime(n):
     """Return (True or False, number of checks) using trial division up to sqrt(n)."""

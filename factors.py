@@ -1,8 +1,3 @@
-# DSCM4L4 Activity 2: That's a Fact - all the factors of a number (complete program)
-# How to run: python3 factors.py, or paste the whole file into one Google Colab
-#   cell and press Run. Type a whole number, or just press Enter to see the demo only.
-# A factor of n divides n with remainder 0. Factors come in pairs: i and n // i.
-
 
 def read_whole_number(prompt):
     """Return a whole number 0 or more, or None when nothing (or bad text) is typed."""

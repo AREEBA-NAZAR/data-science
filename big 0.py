@@ -1,9 +1,3 @@
-# DSCM4L2 Activity 1: Big-O in Action (complete program)
-# How to run: python3 big_o_in_action.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Three functions work on a list of n scores and count their own operations.
-# We divide each exact count by its dominant term: the result settles to a constant.
-
 
 def first_middle_last(scores):
     """Read three scores: 3 operations, whatever n is."""

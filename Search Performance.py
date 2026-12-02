@@ -1,9 +1,3 @@
-# DSCM4L2 Activity 2: Search Performance (complete program)
-# How to run: python3 search_performance.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Linear search counts its checks. We search for every number in the list and for
-# one missing number, then find the best, worst and average number of checks.
-
 
 def linear_search(items, target):
     """Return (index of target or -1, number of checks made)."""

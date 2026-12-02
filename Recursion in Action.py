@@ -1,8 +1,4 @@
-# DSCM4L3 Activity 2: Recursion in Action (complete program)
-# How to run: python3 recursion_in_action.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# countdown calls itself with num - 1 until num is 0. We count every call and the
-# deepest point of the call stack (how many calls are waiting at the same time).
+
 import sys
 
 

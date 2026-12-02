@@ -1,8 +1,3 @@
-# DSCM4L3 Activity 1: Search Smarter (complete program)
-# How to run: python3 search_smarter.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Binary search works on a SORTED list: check the middle item, then keep only the
-# half where the target can be. Every check is counted. -1 means "not in the list".
 
 
 def linear_search(items, target):

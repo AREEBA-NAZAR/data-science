@@ -1,8 +1,3 @@
-# DSCM4L4 Activity 3: Roman Numerals to Integer - Roman numerals to whole numbers (complete program)
-# How to run: python3 roman_to_int.py, or paste the whole file into one Google Colab
-#   cell and press Run. Type a Roman numeral, or just press Enter to see the demo only.
-# Rule: add each letter's value, but if a letter is smaller than the letter after it,
-# subtract it instead (IV = -1 + 5 = 4, XC = -10 + 100 = 90).
 
 VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
 

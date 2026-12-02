@@ -1,9 +1,3 @@
-# DSCM4L4 Activity 1: Armstrong Numbers - is it an Armstrong number? (complete program)
-# How to run: python3 armstrong.py, or paste the whole file into one Google Colab
-#   cell and press Run. Type a whole number, or just press Enter to see the demo only.
-# An Armstrong number equals the sum of its digits, each raised to the power of the
-# number of digits. Example: 153 = 1**3 + 5**3 + 3**3 = 1 + 125 + 27.
-
 
 def read_whole_number(prompt):
     """Return a whole number 0 or more, or None when nothing (or bad text) is typed."""

@@ -1,9 +1,3 @@
-# DSCM4L3 Activity 3: Complexity Ladder (complete program)
-# How to run: python3 complexity_ladder.py, or paste the whole file into one
-#   Google Colab cell and press Run. No other files and no installs are needed.
-# Four rungs of the complexity ladder, each one COUNTED by a loop:
-# O(1), O(log n), O(n) and O(n^2). Then we double n and compare.
-
 
 def constant_steps(n):
     """Read the first item of a list of n items: one step, whatever n is."""
